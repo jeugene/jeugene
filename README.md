@@ -6,7 +6,7 @@ Hands-on, customer-obsessed leader, architect and engineer with 20+ years of exp
 * **Hands-on Cloud Architect, Security Architect, Data Architect, Java Architect, DevOps Architect**
 * **Mentored and Coached 100+ Engineers and Architects. Authored 1+ million lines of code in Java and other languages**
 * **Data** expert in AI, Big Data, Data Lake, Lakehouse, Data Engineering, Data Governance
-* **Security** expert in IAM, CSPM, DSPM, ASPM, Cloud Security, Data Security, App Security, SAST, SCA, DevSecOps, Security At Scale and compliance (NIST, ISO, HIPAA..)
+* **Security** expert in IAM, CSPM, DSPM, ASPM, Cloud Security, Data Security, App Security, SAST, SCA, DevSecOps, Security At Scale and compliance (NIST, ISO, HIPAA)
 * Domain knowledge in Finance, Payments, Banking, Healthcare, eCommerce, SaaS, Enterprise Solutions
 
 ## Ex-Employers and Customers
