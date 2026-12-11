@@ -3,7 +3,7 @@
 Hands-on, customer-obsessed leader, architect and engineer with 20+ years of experience engineering secure, scalable solutions that transform visionary concepts into profitable business assets. Expert in AI, data, security, digital transformations, and cloud migrations. Proven mastery in building secure, event-driven, high-throughput, fault-tolerant, resilient, and self-healing distributed cloud solutions, backed by an 11-year consecutive track record of architecting AWS cloud solutions.
 * **Advisor, Technophile, Engineer, Mentor, Researcher**
 * Broad experience in product strategy, product vision, roadmap, agile
-* **Hands-on Cloud Architect, Data Architect, Security Architect, Java Architect, DevOps Architect**
+* **Hands-on Cloud Architect, Security Architect, Data Architect, Java Architect, DevOps Architect**
 * **Mentored and Coached 100+ Engineers and Architects. Authored 1+ million lines of code in Java and other languages**
 * **Data** expert in AI, Big Data, Data Lake, Lakehouse, Data Engineering, Data Governance
 * **Security** expert in IAM, CSPM, DSPM, ASPM, Cloud Security, Data Security, App Security, SAST, SCA, DevSecOps, Security At Scale and compliance (NIST, ISO, HIPAA..)
